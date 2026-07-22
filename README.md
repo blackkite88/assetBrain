@@ -126,4 +126,3 @@ Reports entity-extraction accuracy, graph linkage completeness, answer quality, 
 
 - `backend/README.md` — backend architecture, API, event contract, setup
 - `frontend/README.md` — frontend setup and integration
-- `docs/nexora-build-spec.pdf` — the original design/architecture spec
